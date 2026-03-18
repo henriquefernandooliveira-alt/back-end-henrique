@@ -1,0 +1,19 @@
+<!DOCTYPE html >
+ <html lang = "pt-br" >
+ <head>
+ <meta charset = "UTF-8" >
+ <title> Teste de JavaScript </title>
+ </head>
+ <body>
+ <script lang = "javascript" >
+    deixar a = 10 ;
+    deixar b = 3 ;
+    deixar soma = 0 ;
+
+    soma = a + b
+    documento.escrever ( "A soma de A + B : " + soma ) ;
+    console.log ( soma ) ;​
+    </script>
+ </body>
+ </html>
+
